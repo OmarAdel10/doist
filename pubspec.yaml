@@ -41,7 +41,7 @@ dependencies:
   hydrated_bloc: ^11.0.0
   uuid: ^4.5.2
   path_provider: ^2.1.5
-  flutter_bloc: ^9.1.1
+  flutter_bloc: ^9.1.2
   flutter_slidable: ^4.0.3
   local_auth: ^3.0.0
   smooth_page_indicator: ^3.0.0
